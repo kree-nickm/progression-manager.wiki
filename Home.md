@@ -2,4 +2,5 @@ Welcome to the Genshin Manager wiki! While this app is called "Genshin Manager",
 
 * **Genshin Usage Guide**
    * [[Importing and Exporting]]
+   * [[Preferences]]
 * [[FAQ]]
