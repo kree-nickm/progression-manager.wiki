@@ -28,6 +28,9 @@ Last but not least, clicking a character's name/icon will open the character det
       * The crit ratio preferences will dynamically change the Crit Rate and Crit DMG priorities based on how far your crit ratio strays from the given one.
 * Lastly, the bottom section lets you see a sorted list of your artifacts based on all of the preferences specified above. The best artifacts for this character will be on top. 'Filter Set' will only show your character's favorite sets. 'Filter Already Equipped' will hide any artifact that is equipped to someone else. You can then equip artifacts to the character by clicking the grey button that looks like a person, or trade artifacts with another character by clicking on that character's icon. You can also change all of the artifacts' stats in this section by clicking on them.
 
+### Showcase
+The camera icon in the footer of the character list will allow you to set up a character showcase. Select the characters that you want to appear in the showcase, and then click Go. A new page will open that shows those characters with their stats and gear all in a nice display, ready to be shown off to others. Unfortunately, you can't actually share this page with anyone (yet), so you will need to take a screenshot of your browser window and then share that screenshot.
+
 ## Weapons
 The weapons list functions exactly the same as above, except that you can actually change which character has which weapon equipped from this list. The eye icon next to the character's name will open that character's details. You can also click the weapon's name/icon to open the weapon details, which shows the weapons stats, will eventually show the stat goals (same as the character popup), show the current weapon passive, and lastly list the materials for every ascension. This section functions the same as in the character details.
 
