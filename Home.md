@@ -4,4 +4,5 @@ Welcome to the Genshin Manager wiki! While this app is called "Genshin Manager",
    * [[Importing and Exporting]]
    * [[Preferences]]
    * [[The Lists]]
+      * [[Character Details]]
 * [[FAQ]]
