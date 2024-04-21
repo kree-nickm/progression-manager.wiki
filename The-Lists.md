@@ -8,7 +8,7 @@ To the right of your character stats, you'll see ascension materials and talent 
 To the right of the materials, you can see your character's current gear. You can't change the gear from the list. In order to do that you'll need to open a character's details (see below). In text-only-mode, the gear display is quite simplistic. However, in icons-mode, all artifact stats will be displayed on the list, giving you even more information. The green-to-red smiley/highlight gives you an indication of how good the character's equipped artifacts are for them based on your currently selected build for that character (see below).
 
 ### Character Details
-Last but not least, clicking a character's name/icon will open the character details popup. This popup is complicated enough to warrant its own page, but to sum it up:
+Last but not least, clicking a character's name/icon will open the character details popup. Visit [[Character Details]] for a complete guide, but the following is a summary:
 * You can see the same stats as above and change them in the same way, except here you can actually change your weapon.
 * You can specify goals for those stats, which will then show you the materials you need to achieve those upgrades (this part is still a work-in-progess, it looks ugly at the moment).
 * The Ascension Materials popup will show you the materials for every single ascension, including the one you're on. Clicking the up arrow will automatically spend all of the materials that the ascension costs and increase it.
