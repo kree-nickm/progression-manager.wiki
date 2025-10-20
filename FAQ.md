@@ -1,6 +1,5 @@
 **Will you add support for [insert game here]?**
 > I will only add support for games that I play, because as I said in the description, I made this app for myself. However, even if I do play a game that needs a manager like this, I could only support it if some other resource extracts and compiles the game data that I would need for that game. Some games you are likely to ask about:
 > * HSR: I don't play it and probably never will, so no.
-> * WuWa: Already a work-in-progress, but I'm not enjoying the game, and don't know how long I will keep it up. That said, I can load all game data from Dimbreath into my app with a handful of clicks using scripts that I made, so unless that changes, it would require very little effort for me to maintain support for WuWa even if I quit the game. Will I? Time will tell.
-> * ZZZ: I do play it, but mostly as an afterthought. I'm not particularly enjoying it, and don't care enough about it to micromanage my progression with this app. However, I might add it anyway eventually, just because it shouldn't be that hard to do using the same code I use for Genshin and WuWa.
-> * HI3: Adding this on here to say that I do play it and would consider supporting it, but it doesn't appear that Dimbreath hosts game data repositories for it, and I don't really feel like fetching that from some other site. Plus, a financial planner would serve you better than an app like this, because the only progression that matters in HI3 is your bank account.
+> * WuWa: Used to support it, but I quit and have no intention of continuing.
+> * ZZZ: I plan on supporting ZZZ in the future, but don't hold your breath - there's a lot of other things I want to work on first.
